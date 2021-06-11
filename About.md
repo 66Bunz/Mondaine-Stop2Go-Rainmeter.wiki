@@ -1,0 +1,2 @@
+# [About]
+I haven't created this skin, I started from a pre-existing skin made by [**Monochromatope**](https://www.deviantart.com/monochromatope) | Shayne Holmes on [Deviantart](https://www.deviantart.com/) that had various problems and developed as it is today.
