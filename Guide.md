@@ -1,4 +1,4 @@
-# [Guide]
-In this pack there is a customizable skin of the Swiss Railways famous clock Stop2Go by Mondaine. Once downloaded and installed the package, this file and the clock will show up. The clock default variant is the Classic one, but you can customize it with a simple right click on it, and opening the settings. With the first setting you can decide which variant to show, the default Classic one, a Dark one and a User one, of which you can edit everything from the other settings below the first one. 
 
-__DISCLAIMER: all the settings are valid only for the User version and not for the Classic and the Dark one, except for the size setting, that is global.__ 
+<p><h2 align="center">Guide</h2></p>
+
+In this pack there is a customizable skin of the Swiss Railways famous Stop2Go clock by Mondaine. Once downloaded and installed the package, the clock will show up. The clock default variant is the Classic one, but you can replace it with a Dark version with a simple right click on it, and selecting the option. 
