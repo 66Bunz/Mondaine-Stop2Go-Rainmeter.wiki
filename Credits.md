@@ -1,4 +1,5 @@
-# [Credits]
+<p><h2 align="center">Credits</h2></p>
+
 [**Monochromatope**](https://www.deviantart.com/monochromatope) | Shayne Holmes
 - [*Swiss Railway Clock - Stop2Go edition*](https://www.deviantart.com/monochromatope/art/Swiss-Railway-Clock-Stop2Go-edition-592873114) (I reviewed/modified his code)
 
